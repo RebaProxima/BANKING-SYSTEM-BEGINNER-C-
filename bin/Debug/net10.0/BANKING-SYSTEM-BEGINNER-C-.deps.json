@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BANKING-SYSTEM-BEGINNER-C-/1.0.0": {
+        "runtime": {
+          "BANKING-SYSTEM-BEGINNER-C-.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BANKING-SYSTEM-BEGINNER-C-/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

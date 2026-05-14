@@ -1,13 +1,14 @@
+using System;
 using System.Collections.Generic;
 
 public class BankService
 {
     //List of accounts
-      private List<Account> accounts = new List<Account>();
-      private int nextAccountNumber = 1001;
+    private List<Account> accounts = new List<Account>();
+    private int nextAccountNumber = 1001;
 
-      //Method to create an account
-      public void CreateAccount()
+    //Method to create an account
+    public void CreateAccount()
     {
         //Name of account
         Console.Write("Enter owner name: ");
@@ -68,8 +69,86 @@ public class BankService
     //Method to withdraw
     public void Withdraw()
     {
-        
+        //Create account
+        Account account = FindAccount();
+        //Check if the account exists
+        if(account == null)
+        {
+            Console.WriteLine("Account not found");
+            return;
+        }
+
+        Console.WriteLine("Enter the withdrawal amount: R");
+        decimal amount = decimal.Parse(Console.ReadLine());
+
+        //Check if we havea nagative amount or not
+        if(amount < 0)
+        {
+            Console.WriteLine("The amount must be greater than 0");
+            return;
+        }
+
+        //Check if the money withdrawn is not greater than the available balance
+        if(amount > account.Balance)
+        {
+            Console.WriteLine("Insufficient funds");
+            return;
+        }
+
+        //Reduce the total balance 
+        account.Balance -= amount;
+        account.Transactions.Add(new Transaction("Withdrawal", amount));
+
+        Console.WriteLine("Withdrawal successful.");
+        Console.WriteLine($"New balance: R{account.Balance}");
     }
+
+    public void CheckBalance()
+    {
+        Account account = FindAccount();
+
+        if(account == null)
+        {
+            Console.WriteLine("Account not found");
+            return;
+        }
+
+        //Show avaiolable balance
+        Console.WriteLine($"Current balance: R{account.Balance}");
+    }
+
+    public void ShowAccountDetails()
+    {
+        Account account = FindAccount();
+
+        if(account == null)
+        {
+            Console.WriteLine("Account not found");
+            return;
+        }
+
+        account.ShowAccountInfo();
+    }
+
+        public void ShowTransactionHistory()
+    {
+        Account account = FindAccount();
+
+        if (account == null)
+        {
+            Console.WriteLine("Account not found.");
+            return;
+        }
+
+        Console.WriteLine("Transaction History:");
+
+        foreach (Transaction transaction in account.Transactions)
+        {
+            transaction.ShowTransaction();
+        }
+    }
+
+
 
     //Helper functions
     //Fina an account
@@ -80,11 +159,13 @@ public class BankService
 
         foreach(Account account in accounts)
         {
-            if(account.accountNumber == accountNumber)
+            if(account.AccountNumber == accountNumber)
             {
                 return account;
             }
         }
+
+        return null;
     }
 
 }

@@ -1,0 +1,15 @@
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.AssemblyInfoInputs.cache
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.AssemblyInfo.cs
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.csproj.CoreCompileInputs.cache
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.sourcelink.json
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/bin/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/bin/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.deps.json
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/bin/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.runtimeconfig.json
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/bin/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.dll
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/bin/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.pdb
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.dll
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/refint/BANKING-SYSTEM-BEGINNER-C-.dll
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.pdb
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/BANKING-SYSTEM-BEGINNER-C-.genruntimeconfig.cache
+/workspaces/BANKING-SYSTEM-BEGINNER-C-/obj/Debug/net10.0/ref/BANKING-SYSTEM-BEGINNER-C-.dll

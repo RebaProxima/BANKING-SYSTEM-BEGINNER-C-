@@ -3,10 +3,9 @@ using System.Collections.Generic;
 class Account
 {
     //Declared variables and setter and getter functions;
-    public string AccountNumber {get; set;}
-    public string Name {get; set;}
-    public double Balance {get; set;}
-    public string AccountType {get; set;}
+    public int AccountNumber {get; set;}
+    public string OwnerName { get; set; }
+    public decimal Balance {get; set;}
 
     //Declaring a list of Transactions
     public List<Transaction> Transactions { get; set;}
@@ -15,7 +14,7 @@ class Account
     public Account(int accountNumber, string ownerName, decimal balance)
     {
         AccountNumber = accountNumber;
-        Name = ownerName;
+        OwnerName = ownerName;
         Balance = balance;
         Transactions = new List<Transaction>();
     }
